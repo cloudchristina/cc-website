@@ -11,9 +11,6 @@ export default async function BlogsPage() {
       <header className="mb-10">
         <p className="eyebrow">Blogs</p>
         <h1 className="mt-2 font-serif text-4xl text-ink">Things I figured out</h1>
-        <p className="mt-3 max-w-prose text-body leading-relaxed">
-          Notes from real work, written so the next person (often future me) doesn&apos;t have to start from zero.
-        </p>
       </header>
       <div>
         {posts.map(post => <PostCard key={post.slug} post={post} basePath="blogs" />)}

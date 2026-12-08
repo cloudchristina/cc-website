@@ -29,7 +29,11 @@ function PillarIcon({ pillar }: { pillar: Pillar }) {
     )
   }
   if (icon?.src) {
-    return <Image src={icon.src} alt="" width={40} height={40} unoptimized className="h-10 w-10 object-contain" />
+    return (
+      <span className="grid h-10 w-10 shrink-0 place-items-center rounded-[10px] bg-[#242938]">
+        <Image src={icon.src} alt="" width={26} height={26} unoptimized className="h-[26px] w-[26px] object-contain" />
+      </span>
+    )
   }
   return (
     <span className="grid h-10 w-10 place-items-center rounded-lg bg-[#f3f4f6] font-semibold text-[#374151] dark:bg-[#1e293b] dark:text-[#cbd5e1]">

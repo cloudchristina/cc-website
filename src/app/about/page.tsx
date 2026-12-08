@@ -4,12 +4,16 @@ import Link from 'next/link'
 
 export const metadata: Metadata = { title: 'About' }
 
-const recognition = [
-  'AWS Community Builder',
-  'AWS Golden Jacket recipient',
-  'AWS All Builders Welcome (ABW) Grant recipient, re:Invent 2025 & 2026',
-  'Women In Digital 2026 finalist, Cloud and Infrastructure Excellence',
-  'Public speaker, AWS Community Day Australia 2026',
+const recognition: { text: string; href?: string; linkLabel?: string }[] = [
+  { text: 'AWS Community Builder' },
+  { text: 'AWS Golden Jacket recipient' },
+  { text: 'AWS All Builders Welcome (ABW) Grant recipient, re:Invent 2025 & 2026' },
+  { text: 'Women In Digital 2026 finalist, Cloud and Infrastructure Excellence' },
+  {
+    text: 'Public speaker, AWS Community Day Australia 2026',
+    href: 'https://www.youtube.com/watch?v=tCiEQ5YB9wo',
+    linkLabel: 'Watch the recording',
+  },
 ]
 
 export default function AboutPage() {
@@ -58,9 +62,24 @@ export default function AboutPage() {
         </h2>
         <ul className="space-y-2 text-[#374151] dark:text-[#cbd5e1]">
           {recognition.map(item => (
-            <li key={item} className="flex gap-3">
+            <li key={item.text} className="flex gap-3">
               <span aria-hidden className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#9ca3af]" />
-              {item}
+              <span>
+                {item.text}
+                {item.href && (
+                  <>
+                    {' · '}
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline underline-offset-2 hover:text-[#111827] dark:hover:text-white"
+                    >
+                      {item.linkLabel} ↗
+                    </a>
+                  </>
+                )}
+              </span>
             </li>
           ))}
         </ul>

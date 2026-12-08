@@ -1,8 +1,7 @@
 import type { Draftable } from '@/lib/drafts'
 import { matchTags } from '@/lib/tags'
 
-// The /life page, section by section. Entries marked `todo` are placeholders:
-// visible in `npm run dev`, removed in production. Replace them with your own.
+// The /life page, section by section. Add entries to a section's `entries`.
 
 export interface LifeEntry extends Draftable {
   title: string
@@ -27,8 +26,6 @@ export const lifeSections: LifeSection[] = [
     intro: 'The ideas I keep coming back to, at work and outside it.',
     entries: [
       { title: 'Keep making things better', detail: 'Once something works, improve it.' },
-      { title: 'Add a principle you live by', detail: 'One line on what it means to you', todo: true },
-      { title: 'Add a thinker or idea that shaped you', todo: true },
     ],
     noteTags: ['philosophy', 'stoicism', 'ideas'],
   },
@@ -36,19 +33,14 @@ export const lifeSections: LifeSection[] = [
     id: 'travel',
     name: 'Travel',
     intro: 'Places that changed how I see things.',
-    entries: [
-      { title: 'Add a place', detail: 'When you went, and what stayed with you', todo: true },
-      { title: 'Add a place', detail: 'Optional: link a photo album with href', todo: true },
-    ],
+    entries: [],
     noteTags: ['travel'],
   },
   {
     id: 'growth',
     name: 'Personal growth',
     intro: 'Habits, books and practice: the systems behind getting a little better each week.',
-    entries: [
-      { title: 'Add what you are working on now', detail: 'A habit, a skill, a goal', todo: true },
-    ],
+    entries: [],
     noteTags: ['books', 'productivity', 'habits', 'growth', 'learning'],
   },
 ]

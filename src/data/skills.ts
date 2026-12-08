@@ -17,7 +17,7 @@ export interface Pillar {
   headline: string
   summary: string
   /** skillicons.dev id, an inline brand logo (src/components/BrandIcon.tsx), or a /public path. */
-  icon?: { skillicons?: string; brand?: 'databricks' | 'claude'; src?: string }
+  icon?: { skillicons?: string; brand?: 'claude'; src?: string }
   /** First entries are the ones Home shows, so put the strongest first. */
   tools: Item[]
   whatIDo: Item[]
@@ -69,7 +69,7 @@ export const pillars: Pillar[] = [
     name: 'Databricks',
     headline: 'Data platforms on the lakehouse.',
     summary: 'Data platforms on the lakehouse.',
-    icon: { brand: 'databricks' },
+    icon: { src: '/icons/databricks.png' },
     tools: [{ text: 'Add tools, e.g. Unity Catalog, Delta Lake, Workflows', todo: true }],
     whatIDo: [{ text: 'Describe your Databricks platform work', todo: true }],
     tags: ['databricks', 'spark', 'delta-lake', 'unity-catalog', 'data'],
