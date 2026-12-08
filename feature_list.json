@@ -17,8 +17,9 @@
     {
       "id": "F3",
       "name": "/work page: four pillars (AWS, Kubernetes, Databricks, AI engineering with Claude) with tools, what I do, and evidence linked by tag; projects",
-      "status": "in_progress",
-      "verify": "npm run verify"
+      "status": "done",
+      "verify": "npm run verify",
+      "verified_at": "2026-12-08T12:02:39"
     },
     {
       "id": "F4",

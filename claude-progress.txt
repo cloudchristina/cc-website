@@ -7,3 +7,8 @@ Next action: F1 cleanup.
 Did: removed 11 Finder duplicates, /writing+/projects merged with redirects, lint errors fixed, broken content test fixed; new tokens/fonts/header/footer, draft (placeholder) mechanism hidden in prod.
 Evidence: logs/npm-20261208-113708.log (EXIT 0, 14 tests pass, 0 lint errors)
 Next: F3 build src/data/skills.ts and src/app/work/page.tsx.
+
+## 2026-12-08 12:02 F3: done
+Did: src/data/skills.ts (4 pillars, tools, what I do, tag-matched evidence via evidenceFor) + src/app/work/page.tsx with #projects anchor; unknown facts left as todo drafts.
+Evidence: logs/npm-20261208-115727.log (EXIT 0, 17 tests); verifier PASS logs/verify-F3-20261208-115948.log
+Next: F4 build src/data/life.ts and src/app/life/page.tsx (now, books, running, piano, travel, also).
