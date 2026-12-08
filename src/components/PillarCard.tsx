@@ -36,7 +36,7 @@ function PillarIcon({ pillar }: { pillar: Pillar }) {
     )
   }
   return (
-    <span className="grid h-10 w-10 place-items-center rounded-lg bg-[#f3f4f6] font-semibold text-[#374151] dark:bg-[#1e293b] dark:text-[#cbd5e1]">
+    <span className="grid h-10 w-10 shrink-0 place-items-center rounded-[10px] bg-[#242938] font-semibold text-white">
       {pillar.name.charAt(0)}
     </span>
   )
@@ -48,17 +48,17 @@ export default function PillarCard({ pillar }: { pillar: Pillar }) {
   return (
     <Link
       href={`/tech#${pillar.id}`}
-      className="group flex gap-4 rounded-xl border border-[#e5e7eb] bg-white p-5 transition-colors hover:border-[#d1d5db] dark:border-[#1e293b] dark:bg-[#131720] dark:hover:border-[#374151]"
+      className="card group flex gap-4 p-5 transition-colors hover:border-ink/30"
     >
       <PillarIcon pillar={pillar} />
       <div className="min-w-0">
-        <h3 className="font-semibold text-[#111827] dark:text-[#f1f5f9]">
+        <h3 className="font-medium text-ink">
           {pillar.name}
-          <span className="ml-1 text-[#9ca3af] opacity-0 transition-opacity group-hover:opacity-100">→</span>
+          <span className="ml-1 text-muted opacity-0 transition-opacity group-hover:opacity-100">→</span>
         </h3>
-        <p className="mt-1 text-sm leading-snug text-[#4b5563] dark:text-[#94a3b8]">{pillar.headline}</p>
+        <p className="mt-1 text-sm leading-snug text-body">{pillar.headline}</p>
         {tools.length > 0 && (
-          <p className="mt-2 font-mono text-[11px] text-[#9ca3af] dark:text-[#6b7280]">
+          <p className="mt-2 font-mono text-[0.7rem] text-muted">
             {tools.map(t => t.text).join(' · ')}
           </p>
         )}

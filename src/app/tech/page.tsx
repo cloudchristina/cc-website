@@ -31,7 +31,7 @@ export default async function WorkPage() {
         <p className="eyebrow">Tech</p>
         <h1 className="mt-2 font-serif text-4xl text-ink">What I work on</h1>
         <p className="mt-3 max-w-prose text-body leading-relaxed">
-          Four areas I go deep on. Each one links to the writing and projects that show the work.
+          AWS, Kubernetes, Databricks and Gen AI. Each area links to blogs that show the work.
         </p>
         <nav aria-label="pillars" className="mt-5 flex flex-wrap gap-2">
           {pillars.map(p => (
@@ -45,7 +45,7 @@ export default async function WorkPage() {
       {pillars.map(pillar => {
         const evidence = evidenceFor(pillar, writing)
         return (
-          <Section key={pillar.id} id={pillar.id} eyebrow="Pillar" title={pillar.name} intro={pillar.summary}>
+          <Section key={pillar.id} id={pillar.id} eyebrow="Tech" title={pillar.name} intro={pillar.summary}>
             <div className="grid gap-8 sm:grid-cols-2">
               {visible(pillar.whatIDo).length > 0 && (
                 <div>

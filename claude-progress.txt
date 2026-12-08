@@ -18,3 +18,8 @@ Did: /life with Philosophy, Travel, Personal growth from src/data/life.ts (notes
 Evidence: logs/npm-20261208-121011.log (EXIT 0, 19 tests); verifier PASS logs/npm-20261208-121107.log
 Open: user to supply travel places, philosophy principles, growth focus, Databricks and Gen AI specifics. Asked whether profile.role (tab title "Cloud & platform engineer") should become AI Engineer.
 Next: F5 rebuild Home hero + About story on new design tokens (src/app/page.tsx still uses hex colours and old hero; reuse PillarCard and profile.ts).
+
+## 2026-12-08 12:34 F5: done
+Did: profile.ts is the single source of facts (role AI Platform Engineer, glance list, recognition incl. talk recording). Home rebuilt (who, 4 pillar cards, 3 recent blogs), About rebuilt (at-a-glance, short story, recognition, connect), footer simplified, all pages on design tokens. Removed all placeholders on Tech and Life; Databricks = platform admin + Gen AI; Databricks icon from user's PNG at public/icons/databricks.png.
+Evidence: verifier flagged 2 small issues (Life "More here soon", "production" wording), both fixed; logs/npm-20261208-123343.log EXIT 0, 19 tests.
+Next: user says /tech looks very plain; redesign src/app/tech/page.tsx with icon tiles, tool chips, evidence cards (reuse PillarIcon from src/components/PillarCard.tsx).

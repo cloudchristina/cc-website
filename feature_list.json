@@ -30,9 +30,10 @@
     },
     {
       "id": "F5",
-      "name": "Home + About rebuilt: intro, pillars, recent writing, off-the-clock strip; about story",
-      "status": "pending",
-      "verify": "npm run verify"
+      "name": "Site-wide polish: Home + About rebuilt on design tokens; simple, clean, concise, shows who Christina is; nothing irrelevant",
+      "status": "done",
+      "verify": "npm run verify",
+      "verified_at": "2026-12-08T12:34:07"
     }
   ]
 }

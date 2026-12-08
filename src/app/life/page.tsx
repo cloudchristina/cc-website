@@ -61,9 +61,6 @@ export default async function LifePage() {
                 </ul>
               </div>
             )}
-            {entries.length === 0 && related.length === 0 && (
-              <p className="text-sm text-muted">More here soon.</p>
-            )}
           </Section>
         )
       })}

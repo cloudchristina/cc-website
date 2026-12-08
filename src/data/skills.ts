@@ -56,7 +56,7 @@ export const pillars: Pillar[] = [
       { text: 'Ingress NGINX (migrated off)' },
     ],
     whatIDo: [
-      { text: 'Manage entire production clusters, end to end' },
+      { text: 'Manage entire clusters, end to end' },
     ],
     tags: ['kubernetes', 'k8s', 'gateway-api', 'helm', 'docker', 'devops'],
   },
