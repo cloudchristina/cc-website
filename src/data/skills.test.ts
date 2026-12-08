@@ -2,7 +2,7 @@ import { pillars, evidenceFor } from './skills'
 
 describe('skills', () => {
   it('has the four pillars in order', () => {
-    expect(pillars.map(p => p.id)).toEqual(['aws', 'kubernetes', 'databricks', 'ai'])
+    expect(pillars.map(p => p.id)).toEqual(['aws', 'kubernetes', 'databricks', 'genai'])
   })
 
   it('matches evidence by tag, case-insensitively', () => {

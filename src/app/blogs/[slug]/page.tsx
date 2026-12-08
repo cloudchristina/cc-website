@@ -34,7 +34,7 @@ export default async function BlogPostPage({ params }: Props) {
   return (
     <div className="space-y-10">
       <header className="space-y-4 border-b border-line pb-8">
-        <Link href="/blogs" className="link-arrow">← Writing</Link>
+        <Link href="/blogs" className="link-arrow">← Blogs</Link>
         <h1 className="font-serif text-3xl leading-tight text-ink sm:text-4xl">{post.title}</h1>
         {post.description && <p className="text-lg leading-relaxed text-muted">{post.description}</p>}
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2 font-mono text-xs text-muted">

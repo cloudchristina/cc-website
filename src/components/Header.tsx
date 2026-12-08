@@ -3,8 +3,8 @@ import ThemeToggle from './ThemeToggle'
 import SearchModal from './SearchModal'
 
 export const navLinks = [
-  { href: '/work', label: 'Work' },
-  { href: '/blogs', label: 'Writing' },
+  { href: '/tech', label: 'Tech' },
+  { href: '/blogs', label: 'Blogs' },
   { href: '/life', label: 'Life' },
   { href: '/about', label: 'About' },
 ]

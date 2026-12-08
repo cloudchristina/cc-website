@@ -6,7 +6,7 @@ import { pillars, evidenceFor, type Item } from '@/data/skills'
 import Section from '@/components/Section'
 import Draft from '@/components/Draft'
 
-export const metadata: Metadata = { title: 'Work' }
+export const metadata: Metadata = { title: 'Tech' }
 
 function ItemList({ items, className }: { items: Item[]; className: string }) {
   const shown = visible(items)
@@ -28,7 +28,7 @@ export default async function WorkPage() {
   return (
     <div className="space-y-16">
       <header>
-        <p className="eyebrow">Work</p>
+        <p className="eyebrow">Tech</p>
         <h1 className="mt-2 font-serif text-4xl text-ink">What I work on</h1>
         <p className="mt-3 max-w-prose text-body leading-relaxed">
           Four areas I go deep on. Each one links to the writing and projects that show the work.
@@ -67,7 +67,7 @@ export default async function WorkPage() {
                   ))}
                 </ul>
               ) : (
-                <p className="text-sm text-muted">Writing on this is coming.</p>
+                <p className="text-sm text-muted">Blogs on this are coming.</p>
               )}
             </div>
           </Section>

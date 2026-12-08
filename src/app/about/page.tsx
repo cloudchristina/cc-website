@@ -18,13 +18,17 @@ export default function AboutPage() {
         />
         <div>
           <h1 className="text-3xl font-bold text-[#111827] dark:text-[#f1f5f9] mb-1">Christina Chen</h1>
-          <p className="text-sm text-[#6b7280] dark:text-[#94a3b8]">DevOps Engineer · Builder</p>
+          <p className="text-sm text-[#6b7280] dark:text-[#94a3b8]">AI Engineer · Builder</p>
         </div>
       </div>
 
       {/* ── Story ── */}
       <div className="space-y-3 text-[#374151] dark:text-[#cbd5e1] leading-relaxed">
-        <p>I build on AWS and Kubernetes, and I&apos;m drawn to automation and GenAI.</p>
+        <p>
+          I spent five years as a DevOps engineer, and I bring a builder&apos;s mindset to everything: once something
+          works, I keep making it better.
+        </p>
+        <p>Today I work across AWS, Kubernetes, Databricks and Gen AI, building agents with Claude and AWS Bedrock.</p>
         <p>This site is where I share what I&apos;m figuring out.</p>
       </div>
 

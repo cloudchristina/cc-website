@@ -2,6 +2,8 @@ import { getAllPosts } from '@/lib/content'
 import PostCard from '@/components/PostCard'
 import Link from 'next/link'
 import Image from 'next/image'
+import { pillars } from '@/data/skills'
+import PillarCard from '@/components/PillarCard'
 
 export default async function Home() {
   const posts = await getAllPosts('writing')
@@ -58,58 +60,36 @@ export default async function Home() {
             href="/blogs"
             className="inline-flex items-center gap-1 px-5 py-2.5 border border-[#e5e7eb] dark:border-[#374151] text-[#374151] dark:text-[#cbd5e1] text-sm font-medium rounded-lg hover:bg-[#f9fafb] dark:hover:bg-[#1e293b] transition-colors"
           >
-            Writing →
+            Blogs →
           </Link>
         </div>
       </section>
 
-      {/* ── Tech Stack ── */}
+      {/* ── Expertise ── */}
       <section>
-        <p className="text-xs font-semibold uppercase tracking-widest text-[#9ca3af] dark:text-[#6b7280] mb-5">
-          Tech Stack
-        </p>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-          {[
-            { label: 'Cloud',      icons: 'aws,gcp',              src: null, desc: 'AWS · GCP (learning)' },
-            { label: 'Containers', icons: 'kubernetes,docker',    src: null, desc: 'Kubernetes · Docker' },
-            { label: 'IaC',        icons: 'terraform', src: null, desc: 'Terraform · CloudFormation' },
-            { label: 'CI/CD',      icons: 'github,jenkins', src: null, desc: 'GitHub · Jenkins' },
-            { label: 'Scripting',  icons: 'bash,py',              src: null, desc: 'Bash · Python' },
-            { label: 'OS',         icons: 'linux,windows',        src: null, desc: 'Linux · Windows' },
-            { label: 'AI / GenAI', icons: null, src: '/bedrock.svg', desc: 'AWS Bedrock · LLMs' },
-            { label: 'Agile',      icons: null, src: null,         desc: 'Scrum · Kanban' },
-          ].map(({ label, icons, src, desc }) => (
-            <div
-              key={label}
-              className="flex flex-col items-center gap-2 p-4 rounded-xl bg-white dark:bg-[#131720] border border-[#e5e7eb] dark:border-[#1e293b] hover:border-[#d1d5db] dark:hover:border-[#374151] transition-colors"
-            >
-              {icons ? (
-                <img
-                  src={`https://skillicons.dev/icons?i=${icons}&perline=2`}
-                  alt={desc}
-                  className="h-10"
-                />
-              ) : src ? (
-                <img src={src} alt={desc} className="h-10 w-10 object-contain" />
-              ) : (
-                <div className="h-10 flex items-center justify-center">
-                  <svg className="w-9 h-9 text-[#6b7280] dark:text-[#94a3b8]" fill="none" stroke="currentColor" strokeWidth="1.5" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" />
-                  </svg>
-                </div>
-              )}
-              <span className="text-xs font-medium text-[#374151] dark:text-[#94a3b8]">{label}</span>
-              <span className="text-[10px] text-[#9ca3af] dark:text-[#6b7280] text-center leading-tight">{desc}</span>
-            </div>
+        <div className="flex items-baseline justify-between mb-5">
+          <h2 className="text-xs font-semibold uppercase tracking-widest text-[#9ca3af] dark:text-[#6b7280]">
+            What I specialise in
+          </h2>
+          <Link
+            href="/tech"
+            className="text-sm text-[#6b7280] hover:text-[#111827] dark:text-[#94a3b8] dark:hover:text-[#f1f5f9] transition-colors"
+          >
+            Tech →
+          </Link>
+        </div>
+        <div className="grid gap-3 sm:grid-cols-2">
+          {pillars.map(pillar => (
+            <PillarCard key={pillar.id} pillar={pillar} />
           ))}
         </div>
       </section>
 
-{/* ── Recent Writing ── */}
+{/* ── Recent Blogs ── */}
       <section>
         <div className="flex items-baseline justify-between mb-4">
           <h2 className="text-xs font-semibold uppercase tracking-widest text-[#9ca3af] dark:text-[#6b7280]">
-            Recent Writing
+            Recent Blogs
           </h2>
           <Link
             href="/blogs"

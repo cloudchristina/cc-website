@@ -14,8 +14,8 @@ jest.mock('next-themes', () => ({
 describe('Header', () => {
   it('renders the four sections of the site', () => {
     render(<Header />)
-    expect(screen.getByText('Work')).toHaveAttribute('href', '/work')
-    expect(screen.getByText('Writing')).toHaveAttribute('href', '/blogs')
+    expect(screen.getByText('Tech')).toHaveAttribute('href', '/tech')
+    expect(screen.getByText('Blogs')).toHaveAttribute('href', '/blogs')
     expect(screen.getByText('Life')).toHaveAttribute('href', '/life')
     expect(screen.getByText('About')).toHaveAttribute('href', '/about')
   })
