@@ -12,3 +12,9 @@ Next: F3 build src/data/skills.ts and src/app/work/page.tsx.
 Did: src/data/skills.ts (4 pillars, tools, what I do, tag-matched evidence via evidenceFor) + src/app/work/page.tsx with #projects anchor; unknown facts left as todo drafts.
 Evidence: logs/npm-20261208-115727.log (EXIT 0, 17 tests); verifier PASS logs/verify-F3-20261208-115948.log
 Next: F4 build src/data/life.ts and src/app/life/page.tsx (now, books, running, piano, travel, also).
+
+## 2026-12-08 12:11 F4: done (plus user-requested edits)
+Did: /life with Philosophy, Travel, Personal growth from src/data/life.ts (notes linked by tag via src/lib/tags.ts). Earlier this session, per user: home Tech Stack replaced by 4 pillar cards (AWS, Kubernetes, Databricks, Gen AI), /work renamed /tech (redirect kept), Writing labels renamed Blogs, About says AI Engineer + 5 years DevOps with builder mindset.
+Evidence: logs/npm-20261208-121011.log (EXIT 0, 19 tests); verifier PASS logs/npm-20261208-121107.log
+Open: user to supply travel places, philosophy principles, growth focus, Databricks and Gen AI specifics. Asked whether profile.role (tab title "Cloud & platform engineer") should become AI Engineer.
+Next: F5 rebuild Home hero + About story on new design tokens (src/app/page.tsx still uses hex colours and old hero; reuse PillarCard and profile.ts).

@@ -1,4 +1,5 @@
 import type { Draftable } from '@/lib/drafts'
+import { matchTags } from '@/lib/tags'
 
 // The four areas Christina specialises in. /tech renders the full form and
 // Home renders the short form (headline + top tools), so both stay in sync.
@@ -93,6 +94,5 @@ export const pillars: Pillar[] = [
 
 /** Items whose tags overlap the pillar's tags (case-insensitive), order preserved. */
 export function evidenceFor<T extends { tags: string[] }>(pillar: Pillar, items: T[]): T[] {
-  const wanted = new Set(pillar.tags)
-  return items.filter(i => i.tags.some(t => wanted.has(t.toLowerCase())))
+  return matchTags(pillar.tags, items)
 }

@@ -23,9 +23,10 @@
     },
     {
       "id": "F4",
-      "name": "/life page: now, books, running, piano, travel, also; data-driven from src/data/life.ts",
-      "status": "pending",
-      "verify": "npm run verify"
+      "name": "/life page: philosophy, travel, personal growth; data-driven from src/data/life.ts",
+      "status": "done",
+      "verify": "npm run verify",
+      "verified_at": "2026-12-08T12:11:42"
     },
     {
       "id": "F5",
