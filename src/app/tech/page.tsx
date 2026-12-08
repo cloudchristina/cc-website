@@ -47,18 +47,22 @@ export default async function WorkPage() {
         return (
           <Section key={pillar.id} id={pillar.id} eyebrow="Pillar" title={pillar.name} intro={pillar.summary}>
             <div className="grid gap-8 sm:grid-cols-2">
-              <div>
-                <h3 className="mb-2 text-sm font-medium text-ink">What I do</h3>
-                <ItemList items={pillar.whatIDo} className="list-disc space-y-2 pl-5 text-body" />
-              </div>
-              <div>
-                <h3 className="mb-2 text-sm font-medium text-ink">Tools</h3>
-                <ItemList items={pillar.tools} className="flex flex-wrap gap-2 font-mono text-xs text-muted [&>li]:rounded [&>li]:border [&>li]:border-line [&>li]:px-2 [&>li]:py-1" />
-              </div>
+              {visible(pillar.whatIDo).length > 0 && (
+                <div>
+                  <h3 className="mb-2 text-sm font-medium text-ink">What I do</h3>
+                  <ItemList items={pillar.whatIDo} className="list-disc space-y-2 pl-5 text-body" />
+                </div>
+              )}
+              {visible(pillar.tools).length > 0 && (
+                <div>
+                  <h3 className="mb-2 text-sm font-medium text-ink">Tools</h3>
+                  <ItemList items={pillar.tools} className="flex flex-wrap gap-2 font-mono text-xs text-muted [&>li]:rounded [&>li]:border [&>li]:border-line [&>li]:px-2 [&>li]:py-1" />
+                </div>
+              )}
             </div>
-            <div className="mt-6">
-              <h3 className="mb-2 text-sm font-medium text-ink">Evidence</h3>
-              {evidence.length > 0 ? (
+            {evidence.length > 0 && (
+              <div className="mt-6">
+                <h3 className="mb-2 text-sm font-medium text-ink">Evidence</h3>
                 <ul className="space-y-1">
                   {evidence.map(post => (
                     <li key={post.slug}>
@@ -66,16 +70,14 @@ export default async function WorkPage() {
                     </li>
                   ))}
                 </ul>
-              ) : (
-                <p className="text-sm text-muted">Blogs on this are coming.</p>
-              )}
-            </div>
+              </div>
+            )}
           </Section>
         )
       })}
 
+      {projects.length > 0 && (
       <Section id="projects" eyebrow="Projects" title="Things I've built">
-        {projects.length > 0 ? (
           <ul className="space-y-4">
             {projects.map(p => (
               <li key={p.slug}>
@@ -88,10 +90,8 @@ export default async function WorkPage() {
               </li>
             ))}
           </ul>
-        ) : (
-          <p className="text-muted">Projects are on the way.</p>
-        )}
       </Section>
+      )}
     </div>
   )
 }
