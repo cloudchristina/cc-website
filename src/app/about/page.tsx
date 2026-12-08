@@ -35,19 +35,19 @@ export default function AboutPage() {
       {/* ── Story ── */}
       <div className="space-y-4 text-[#374151] dark:text-[#cbd5e1] leading-relaxed">
         <p>
-          Christina is a Senior Cloud Consultant at Mantel, specialising in AWS, Kubernetes, platform engineering and
-          building agentic solutions. She brings five years of DevOps experience and a builder&apos;s mindset: once
-          something works, she keeps making it better.
+          I&apos;m a Senior Cloud Consultant at Mantel, specialising in AWS, Kubernetes, platform engineering and
+          building agentic solutions. I bring five years of DevOps experience and a builder&apos;s mindset: once
+          something works, I keep making it better.
         </p>
         <p>
-          Before tech, she spent seven years as a Cardiac ICU registered nurse and earned two bachelor&apos;s degrees.
-          That clinical grounding shapes how she builds: calm under pressure, rigorous about reliability, and focused on
+          Before tech, I spent seven years as a Cardiac ICU registered nurse and earned two bachelor&apos;s degrees.
+          That clinical grounding shapes how I build: calm under pressure, rigorous about reliability, and focused on
           the people who depend on the systems.
         </p>
         <p>
-          She regularly shares practical lessons from designing and building cloud platforms through technical{' '}
+          I regularly share practical lessons from designing and building cloud platforms through technical{' '}
           <Link href="/blogs" className="underline underline-offset-2 hover:text-[#111827] dark:hover:text-white">blogs</Link>{' '}
-          and community talks, and co-organises the Cloud Native Melbourne CNCF meetup to help grow the tech community.
+          and community talks, and co-organise the Cloud Native Melbourne CNCF meetup to help grow the tech community.
         </p>
       </div>
 
@@ -72,7 +72,7 @@ export default function AboutPage() {
           Outside work
         </h2>
         <p className="text-[#374151] dark:text-[#cbd5e1] leading-relaxed">
-          Piano, chess, and running. She&apos;s a regular runner who used to run half marathons.{' '}
+          Piano, chess, and running. I&apos;m a regular runner and used to run half marathons.{' '}
           <Link href="/life" className="underline underline-offset-2 hover:text-[#111827] dark:hover:text-white">More on life →</Link>
         </p>
       </section>

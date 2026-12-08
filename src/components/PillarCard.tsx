@@ -2,6 +2,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { visible } from '@/lib/drafts'
 import type { Pillar } from '@/data/skills'
+import BrandIcon from './BrandIcon'
 
 const TOP_TOOLS = 3
 
@@ -19,11 +20,11 @@ function PillarIcon({ pillar }: { pillar: Pillar }) {
       />
     )
   }
-  if (icon?.simple) {
+  if (icon?.brand) {
     // Same dark rounded tile skillicons uses, so all four icons line up.
     return (
       <span className="grid h-10 w-10 shrink-0 place-items-center rounded-[10px] bg-[#242938]">
-        <Image src={`https://cdn.simpleicons.org/${icon.simple}`} alt="" width={24} height={24} unoptimized className="h-6 w-6" />
+        <BrandIcon name={icon.brand} className="h-6 w-6" />
       </span>
     )
   }

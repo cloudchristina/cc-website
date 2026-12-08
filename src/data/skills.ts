@@ -13,11 +13,11 @@ export interface Item extends Draftable {
 export interface Pillar {
   id: string
   name: string
-  /** One line, practitioner voice: what she does in this area, not a tool list. */
+  /** Home card line: short, broad and confident. Not a list of specifics. */
   headline: string
   summary: string
-  /** skillicons.dev id, simpleicons.org slug (drawn on a matching tile), or a /public path. */
-  icon?: { skillicons?: string; simple?: string; src?: string }
+  /** skillicons.dev id, an inline brand logo (src/components/BrandIcon.tsx), or a /public path. */
+  icon?: { skillicons?: string; brand?: 'databricks' | 'claude'; src?: string }
   /** First entries are the ones Home shows, so put the strongest first. */
   tools: Item[]
   whatIDo: Item[]
@@ -29,8 +29,8 @@ export const pillars: Pillar[] = [
   {
     id: 'aws',
     name: 'AWS',
-    headline: 'Infrastructure as code on AWS, from accounts and networking to EKS.',
-    summary: 'Cloud foundations and the services that run on them.',
+    headline: 'AWS Community Builder · AWS Golden Jacket',
+    summary: 'AWS Community Builder and AWS Golden Jacket recipient. Cloud foundations, built as code.',
     icon: { skillicons: 'aws' },
     tools: [
       { text: 'Terraform' },
@@ -40,7 +40,7 @@ export const pillars: Pillar[] = [
       { text: 'Add the AWS services you use most', todo: true },
     ],
     whatIDo: [
-      { text: 'Build and run AWS infrastructure as code with Terraform and CloudFormation' },
+      { text: 'Design and build AWS platforms as code' },
       { text: 'Add specifics, e.g. landing zones, networking, security', todo: true },
     ],
     tags: ['aws', 'eks', 'iam', 'terraform', 'cdk', 'cloudformation'],
@@ -48,8 +48,8 @@ export const pillars: Pillar[] = [
   {
     id: 'kubernetes',
     name: 'Kubernetes',
-    headline: 'Production clusters on EKS, including moving ingress to Gateway API.',
-    summary: 'Running and evolving production clusters.',
+    headline: 'Manage entire clusters, end to end.',
+    summary: 'Manage entire clusters, end to end.',
     icon: { skillicons: 'kubernetes' },
     tools: [
       { text: 'Amazon EKS' },
@@ -59,7 +59,7 @@ export const pillars: Pillar[] = [
       { text: 'Add more, e.g. Helm, Argo CD, Karpenter', todo: true },
     ],
     whatIDo: [
-      { text: 'Migrated production ingress from Ingress NGINX to Gateway API on EKS' },
+      { text: 'Manage entire production clusters, end to end' },
       { text: 'Add other cluster work you own', todo: true },
     ],
     tags: ['kubernetes', 'k8s', 'gateway-api', 'helm', 'docker', 'devops'],
@@ -67,9 +67,9 @@ export const pillars: Pillar[] = [
   {
     id: 'databricks',
     name: 'Databricks',
-    headline: 'Data platforms on the lakehouse: pipelines, governance and access.',
-    summary: 'Data platforms: lakehouse, pipelines and governance.',
-    icon: { simple: 'databricks' },
+    headline: 'Data platforms on the lakehouse.',
+    summary: 'Data platforms on the lakehouse.',
+    icon: { brand: 'databricks' },
     tools: [{ text: 'Add tools, e.g. Unity Catalog, Delta Lake, Workflows', todo: true }],
     whatIDo: [{ text: 'Describe your Databricks platform work', todo: true }],
     tags: ['databricks', 'spark', 'delta-lake', 'unity-catalog', 'data'],
@@ -77,16 +77,17 @@ export const pillars: Pillar[] = [
   {
     id: 'genai',
     name: 'Gen AI',
-    headline: 'Agents built with Claude and AWS Bedrock, wired securely into real systems.',
-    summary: 'Building agents and tool integrations that act on real systems.',
-    icon: { simple: 'claude' },
+    headline: 'Agentic solutions with Claude, Codex and more.',
+    summary: 'Agentic solutions with Claude, Codex and more.',
+    icon: { brand: 'claude' },
     tools: [
       { text: 'Claude' },
+      { text: 'Codex' },
       { text: 'AWS Bedrock' },
       { text: 'Add tools, e.g. Claude Code, MCP, Agent SDK', todo: true },
     ],
     whatIDo: [
-      { text: 'Build AI agents with Claude' },
+      { text: 'Build agentic solutions' },
       { text: 'Add specifics: what the agents do, for whom', todo: true },
     ],
     tags: ['ai', 'genai', 'claude', 'bedrock', 'agents', 'mcp', 'llm', 'copilot-studio'],
