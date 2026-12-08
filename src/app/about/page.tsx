@@ -31,7 +31,7 @@ export default function AboutPage() {
         />
         <div>
           <h1 className="text-3xl font-bold text-[#111827] dark:text-[#f1f5f9] mb-1">Christina Chen</h1>
-          <p className="text-sm text-[#6b7280] dark:text-[#94a3b8]">AI Engineer · Builder</p>
+          <p className="text-sm text-[#6b7280] dark:text-[#94a3b8]">AI Platform Engineer</p>
           <p className="mt-2 font-serif text-lg text-[#374151] dark:text-[#cbd5e1]">A lifelong learner &amp; builder.</p>
         </div>
       </div>

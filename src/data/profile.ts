@@ -2,7 +2,7 @@
 export const profile = {
   name: 'Christina Chen',
   handle: 'cloudchristina',
-  role: 'Cloud & platform engineer',
+  role: 'AI Platform Engineer',
   // TODO(christina): add your city, e.g. 'Melbourne'. Left blank rather than guessed.
   location: '',
   oneLiner:
