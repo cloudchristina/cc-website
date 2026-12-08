@@ -24,9 +24,7 @@ export const lifeSections: LifeSection[] = [
     id: 'philosophy',
     name: 'Philosophy',
     intro: 'The ideas I keep coming back to, at work and outside it.',
-    entries: [
-      { title: 'Keep making things better', detail: 'Once something works, improve it.' },
-    ],
+    entries: [],
     noteTags: ['philosophy', 'stoicism', 'ideas'],
   },
   {
