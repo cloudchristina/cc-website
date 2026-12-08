@@ -16,8 +16,8 @@ export interface Pillar {
   /** One line, practitioner voice: what she does in this area, not a tool list. */
   headline: string
   summary: string
-  /** skillicons.dev id(s), or a /public path. Omitted = generic glyph. */
-  icon?: { skillicons?: string; src?: string }
+  /** skillicons.dev id, simpleicons.org slug (drawn on a matching tile), or a /public path. */
+  icon?: { skillicons?: string; simple?: string; src?: string }
   /** First entries are the ones Home shows, so put the strongest first. */
   tools: Item[]
   whatIDo: Item[]
@@ -69,6 +69,7 @@ export const pillars: Pillar[] = [
     name: 'Databricks',
     headline: 'Data platforms on the lakehouse: pipelines, governance and access.',
     summary: 'Data platforms: lakehouse, pipelines and governance.',
+    icon: { simple: 'databricks' },
     tools: [{ text: 'Add tools, e.g. Unity Catalog, Delta Lake, Workflows', todo: true }],
     whatIDo: [{ text: 'Describe your Databricks platform work', todo: true }],
     tags: ['databricks', 'spark', 'delta-lake', 'unity-catalog', 'data'],
@@ -78,7 +79,7 @@ export const pillars: Pillar[] = [
     name: 'Gen AI',
     headline: 'Agents built with Claude and AWS Bedrock, wired securely into real systems.',
     summary: 'Building agents and tool integrations that act on real systems.',
-    icon: { src: '/bedrock.svg' },
+    icon: { simple: 'claude' },
     tools: [
       { text: 'Claude' },
       { text: 'AWS Bedrock' },

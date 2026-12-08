@@ -19,6 +19,14 @@ function PillarIcon({ pillar }: { pillar: Pillar }) {
       />
     )
   }
+  if (icon?.simple) {
+    // Same dark rounded tile skillicons uses, so all four icons line up.
+    return (
+      <span className="grid h-10 w-10 shrink-0 place-items-center rounded-[10px] bg-[#242938]">
+        <Image src={`https://cdn.simpleicons.org/${icon.simple}`} alt="" width={24} height={24} unoptimized className="h-6 w-6" />
+      </span>
+    )
+  }
   if (icon?.src) {
     return <Image src={icon.src} alt="" width={40} height={40} unoptimized className="h-10 w-10 object-contain" />
   }
