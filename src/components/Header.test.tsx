@@ -1,30 +1,27 @@
 import { render, screen } from '@testing-library/react'
 import Header from './Header'
 
-// Mock next/link
 jest.mock('next/link', () => {
-  return function MockLink({ href, children, ...props }: any) {
+  return function MockLink({ href, children, ...props }: { href: string; children: React.ReactNode }) {
     return <a href={href} {...props}>{children}</a>
   }
 })
 
-// Mock next-themes
 jest.mock('next-themes', () => ({
   useTheme: () => ({ theme: 'light', setTheme: jest.fn(), resolvedTheme: 'light' }),
 }))
 
 describe('Header', () => {
-  it('renders navigation links', () => {
+  it('renders the four sections of the site', () => {
     render(<Header />)
-    expect(screen.getByText('Writing')).toBeInTheDocument()
-    expect(screen.getByText('Notes')).toBeInTheDocument()
-    expect(screen.getByText('Projects')).toBeInTheDocument()
-    expect(screen.getByText('About')).toBeInTheDocument()
+    expect(screen.getByText('Work')).toHaveAttribute('href', '/work')
+    expect(screen.getByText('Writing')).toHaveAttribute('href', '/blogs')
+    expect(screen.getByText('Life')).toHaveAttribute('href', '/life')
+    expect(screen.getByText('About')).toHaveAttribute('href', '/about')
   })
 
   it('renders the site name as a link to home', () => {
     render(<Header />)
-    const homeLink = screen.getByRole('link', { name: /home/i })
-    expect(homeLink).toHaveAttribute('href', '/')
+    expect(screen.getByRole('link', { name: /home/i })).toHaveAttribute('href', '/')
   })
 })

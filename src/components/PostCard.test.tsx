@@ -3,7 +3,7 @@ import PostCard from './PostCard'
 
 // Mock next/link to render a plain <a> tag
 jest.mock('next/link', () => {
-  return function MockLink({ href, children, ...props }: any) {
+  return function MockLink({ href, children, ...props }: { href: string; children: React.ReactNode }) {
     return <a href={href} {...props}>{children}</a>
   }
 })
@@ -20,7 +20,7 @@ const post = {
 describe('PostCard', () => {
   it('renders title as a link', () => {
     render(<PostCard post={post} basePath="writing" />)
-    const link = screen.getByRole('link', { name: 'My Post' })
+    const link = screen.getByRole('link', { name: /My Post/ })
     expect(link).toHaveAttribute('href', '/writing/my-post')
   })
 

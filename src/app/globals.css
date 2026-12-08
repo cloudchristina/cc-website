@@ -3,21 +3,59 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Design tokens. Utilities like bg-paper, text-ink, border-line, text-accent read these. */
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-mono: var(--font-mono-jb), ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #faf8f4;
+  --color-card: #ffffff;
+  --color-ink: #1c1917;
+  --color-body: #44403c;
+  --color-muted: #78716c;
+  --color-line: #e7e2d9;
+  --color-accent: #b45309;
+  --color-accent-soft: #fef3e2;
+}
+
 @layer base {
+  .dark {
+    --color-paper: #121110;
+    --color-card: #1a1917;
+    --color-ink: #f5f2ec;
+    --color-body: #d6d1c8;
+    --color-muted: #9c958b;
+    --color-line: #2c2a26;
+    --color-accent: #f59e0b;
+    --color-accent-soft: #2a2114;
+  }
   html {
     font-size: 17px;
   }
   body {
-    font-family: var(--font-raleway), Raleway, Helvetica, sans-serif;
-    background-color: #f4faf6;
-    color: #374151;
-    -webkit-font-smoothing: antialiased;
+    @apply bg-paper text-body font-sans antialiased;
   }
-  .dark body {
-    background-color: #0f1117;
-    color: #cbd5e1;
+  ::selection {
+    @apply bg-accent-soft text-ink;
   }
   a {
     color: inherit;
+  }
+}
+
+@layer components {
+  /* Small uppercase label used for section eyebrows. */
+  .eyebrow {
+    @apply font-mono text-[0.7rem] uppercase tracking-[0.14em] text-muted;
+  }
+  .chip {
+    @apply inline-flex items-center rounded-full border border-line bg-card px-2.5 py-0.5 text-xs text-body;
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-card;
+  }
+  .link-arrow {
+    @apply text-sm text-muted hover:text-accent transition-colors;
   }
 }

@@ -2,34 +2,34 @@ import Link from 'next/link'
 import ThemeToggle from './ThemeToggle'
 import SearchModal from './SearchModal'
 
-const navLinks = [
-  { href: '/', label: 'Home', mobileHidden: true },
-  { href: '/blogs', label: 'Blogs' },
-  { href: '/projects', label: 'Projects' },
+export const navLinks = [
+  { href: '/work', label: 'Work' },
+  { href: '/blogs', label: 'Writing' },
+  { href: '/life', label: 'Life' },
   { href: '/about', label: 'About' },
 ]
 
 export default function Header() {
   return (
-    <header className="py-5 border-b border-[#e2e8f0] dark:border-[#1e293b] bg-[#f7fafb] dark:bg-[#0f1117]">
-      <div className="max-w-2xl mx-auto px-4 flex items-center justify-between">
-        <Link
-          href="/"
-          aria-label="home"
-          className="font-semibold text-sm tracking-tight text-[#111827] dark:text-[#f1f5f9] hover:text-[#374151] dark:hover:text-white transition-colors"
-        >
-          Christina Chen
+    <header className="sticky top-0 z-40 border-b border-line bg-paper/85 backdrop-blur">
+      <div className="mx-auto flex max-w-3xl items-center justify-between px-5 py-4">
+        <Link href="/" aria-label="home" className="group flex items-center gap-2 text-ink">
+          <span className="grid h-7 w-7 place-items-center rounded-full bg-ink font-serif text-sm text-paper transition-colors group-hover:bg-accent">
+            C
+          </span>
+          <span className="hidden font-serif text-[1.05rem] sm:inline">Christina Chen</span>
         </Link>
-        <nav className="flex items-center gap-3 sm:gap-5">
+        <nav className="flex items-center gap-1 sm:gap-2">
           {navLinks.map(link => (
             <Link
               key={link.href}
               href={link.href}
-              className={`text-sm text-[#6b7280] dark:text-[#94a3b8] hover:text-[#111827] dark:hover:text-[#f1f5f9] transition-colors font-medium${link.mobileHidden ? ' hidden sm:inline' : ''}`}
+              className="rounded-md px-2 py-1 text-sm text-muted transition-colors hover:text-ink"
             >
               {link.label}
             </Link>
           ))}
+          <span className="mx-1 h-4 w-px bg-line" />
           <SearchModal />
           <ThemeToggle />
         </nav>

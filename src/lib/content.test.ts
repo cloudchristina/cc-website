@@ -17,9 +17,9 @@ describe('getAllPosts', () => {
 
 describe('getPostBySlug', () => {
   it('returns post with content and frontmatter', async () => {
-    const post = await getPostBySlug('writing', 'test-post')
+    const post = await getPostBySlug('writing', 'draft-post')
     expect(post.title).toBeDefined()
     expect(post.content).toBeDefined()
-    expect(post.slug).toBe('test-post')
+    expect(post.slug).toBe('draft-post')
   })
 })

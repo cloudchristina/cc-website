@@ -2,6 +2,8 @@ import { getAllPosts, getPostBySlug } from '@/lib/content'
 import MDXContent from '@/components/MDXContent'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
+import Link from 'next/link'
+import { formatDate } from '@/components/PostCard'
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -29,25 +31,15 @@ export default async function NotePage({ params }: Props) {
     notFound()
   }
 
-  const formatted = new Date(note.date + 'T00:00:00').toLocaleDateString('en-US', {
-    year: 'numeric', month: 'long', day: 'numeric',
-  })
-
   return (
-    <div className="space-y-8">
-      <header className="space-y-2">
-        <h1 className="text-2xl font-semibold">{note.title}</h1>
-        <div className="flex items-center gap-3 text-sm text-gray-500 dark:text-gray-400">
-          <time>{formatted}</time>
-          {note.tags.length > 0 && (
-            <span className="flex gap-2">
-              {note.tags.map(tag => (
-                <span key={tag} className="bg-gray-100 dark:bg-gray-800 px-2 py-0.5 rounded text-xs">
-                  {tag}
-                </span>
-              ))}
-            </span>
-          )}
+    <div className="space-y-10">
+      <header className="space-y-4 border-b border-line pb-8">
+        <Link href="/life#books" className="link-arrow">← Bookshelf</Link>
+        <h1 className="font-serif text-3xl leading-tight text-ink">{note.title}</h1>
+        {note.description && <p className="text-lg text-muted">{note.description}</p>}
+        <div className="flex flex-wrap gap-x-4 font-mono text-xs text-muted">
+          <time>{formatDate(note.date, 'long')}</time>
+          {note.tags.map(tag => <span key={tag}>#{tag}</span>)}
         </div>
       </header>
       <MDXContent source={note.content} />

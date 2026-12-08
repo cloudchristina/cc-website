@@ -1,0 +1,9 @@
+== 2026-12-08 11:21 session start ==
+Goal: rebuild site around SME (AWS, Kubernetes, Databricks, AI eng with Claude) + personal (books, travel, running, piano).
+Baseline: build passes; lint had 3 pre-existing errors (any in tests, setState in ThemeToggle).
+Next action: F1 cleanup.
+
+## 2026-12-08 11:39 F1+F2: done
+Did: removed 11 Finder duplicates, /writing+/projects merged with redirects, lint errors fixed, broken content test fixed; new tokens/fonts/header/footer, draft (placeholder) mechanism hidden in prod.
+Evidence: logs/npm-20261208-113708.log (EXIT 0, 14 tests pass, 0 lint errors)
+Next: F3 build src/data/skills.ts and src/app/work/page.tsx.

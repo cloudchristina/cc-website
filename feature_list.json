@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "F1",
+      "name": "Cleanup: remove Finder duplicates, consolidate /writing->/blogs and /projects->/work with redirects, fix pre-existing lint errors",
+      "status": "done",
+      "verify": "npm run verify",
+      "verified_at": "2026-12-08T11:39:01-08:00"
+    },
+    {
+      "id": "F2",
+      "name": "Design system: tokens, fonts, header/footer, nav (Work, Writing, Life, About), placeholder (draft) mechanism hidden in production",
+      "status": "done",
+      "verify": "npm run verify",
+      "verified_at": "2026-12-08T11:39:01-08:00"
+    },
+    {
+      "id": "F3",
+      "name": "/work page: four pillars (AWS, Kubernetes, Databricks, AI engineering with Claude) with tools, what I do, and evidence linked by tag; projects",
+      "status": "in_progress",
+      "verify": "npm run verify"
+    },
+    {
+      "id": "F4",
+      "name": "/life page: now, books, running, piano, travel, also; data-driven from src/data/life.ts",
+      "status": "pending",
+      "verify": "npm run verify"
+    },
+    {
+      "id": "F5",
+      "name": "Home + About rebuilt: intro, pillars, recent writing, off-the-clock strip; about story",
+      "status": "pending",
+      "verify": "npm run verify"
+    }
+  ]
+}

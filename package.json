@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "test": "jest",
-    "test:watch": "jest --watch"
+    "test:watch": "jest --watch",
+    "verify": "jest --watchAll=false && eslint && next build"
   },
   "dependencies": {
     "fuse.js": "^7.1.0",

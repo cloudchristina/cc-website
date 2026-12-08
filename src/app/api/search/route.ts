@@ -8,7 +8,7 @@ export async function GET() {
   ])
 
   const index = [
-    ...writing.map(p => ({ slug: p.slug, title: p.title, description: p.description, tags: p.tags, basePath: 'writing' })),
+    ...writing.map(p => ({ slug: p.slug, title: p.title, description: p.description, tags: p.tags, basePath: 'blogs' })),
     ...notes.map(p => ({ slug: p.slug, title: p.title, description: p.description, tags: p.tags, basePath: 'notes' })),
   ]
 
